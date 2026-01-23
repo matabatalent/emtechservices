@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>emTech Services | Farming & IT Solutions</title>
+    <style>
+        :root {
+            --celeste: #B1F1FF;
+            --medium-blue: #2C7BE5;
+            --turquoise: #40E0D0;
+            --aqua: #00FFFF;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--celeste);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, var(--medium-blue), var(--turquoise));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        .tagline {
+            font-style: italic;
+            font-size: 1.2rem;
+        }
+        nav {
+            background-color: var(--medium-blue);
+            padding: 1rem;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        nav ul li {
+            margin: 0 1rem;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        nav ul li a:hover {
+            color: var(--aqua);
+            border-bottom: 2px solid var(--aqua);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--medium-blue);
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        .service-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .service-content {
+            padding: 1.5rem;
+        }
+        .service-title {
+            color: var(--medium-blue);
+            margin-bottom: 1rem;
+        }
+        .contact-info {
+            background: linear-gradient(135deg, var(--turquoise), var(--aqua));
+            padding: 3rem;
+            color: white;
+            border-radius: 10px;
+            margin-top: 3rem;
+        }
+        .contact-info h2 {
+            margin-bottom: 1.5rem;
+        }
+        .contact-info p {
+            margin-bottom: 1rem;
+        }
+        footer {
+            background-color: var(--medium-blue);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2rem;
+            }
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">emTech Services</div>
+        <img src="logo.jpg">
+        <div class="tagline">Let's Connect - Farming & IT Solutions</div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#farming">Farming</a></li>
+            <li><a href="#it">IT Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section id="farming">
+            <h2 class="section-title">Our Farming Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <!-- Replace with actual image -->
+                        <img src="chicken.jpg">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Chicken Poultry</h3>
+                        <p>High-quality chicken farming with modern techniques for optimal production and health.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <!-- Replace with actual image -->
+                        <img src="duck.jpg" alt="Duck Poultry">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Duck Poultry</h3>
+                        <p>Specialized duck farming with focus on quality breeds and sustainable practices.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <!-- Replace with actual image -->
+                        <img src="boer.jpg"alt="Boer Goats">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Boer Goats</h3>
+                        <p>Premium Boer goat breeding program with excellent genetics and care standards.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="it">
+            <h2 class="section-title">Our IT Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <!-- Replace with actual image -->
+                        <img src="web.jpg" alt="Web Development">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Web Development</h3>
+                        <p>Custom website development tailored to your business needs with modern technologies.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <!-- Replace with actual image -->
+                        <img src="ntwk.jpg" alt="Networking">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Networking</h3>
+                        <p>Professional network setup, maintenance and troubleshooting for businesses.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <!-- Replace with actual image -->
+                        <img src="flyer.png" alt="Graphics Design">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Graphics Design</h3>
+                        <p>Creative graphic design solutions for branding, marketing and visual communication.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <!-- Replace with actual image -->
+                        <img src="hardware.jpg" alt="Hardware Diagnostics">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Hardware Diagnostics</h3>
+                        <p>Comprehensive computer hardware diagnostics and repair services.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="about">
+        <h2>About Us</h2>
+        <div class="about-content">
+            <h3>Our Mission</h3>
+            <p>To bridge the gap between traditional farming and modern technology, providing sustainable agricultural solutions while delivering innovative IT services to empower businesses.</p>
+            
+            <h3>Our Vision</h3>
+            <p>To become Zimbabwe's leading integrated farming and technology service provider, recognized for excellence in both agricultural production and digital solutions.</p>
+            
+            <h3>Core Values</h3>
+            <ul>
+               <li>Professionalism</li>
+                <li>Innovation in both agriculture and technology</li>
+                <li>Sustainable farming practices</li>
+                <li>Customer-centric solutions</li>
+                <li>Integrity and transparency</li>
+                <li>Continuous learning and improvement</li>
+            </ul>
+        </div>
+    </section>
+        
+        <section id="contact">
+            <div class="contact-info">
+                <h2>Contact Us</h2>
+                <p><strong>Phone:</strong> 0712724216 / 0775759906</p>
+                <p><strong>Email:</strong> matabatale@gmail.com / inforemtecservices@gmail.com</p>
+                <p><strong>Address:</strong>1 Harvard Rd, Belvedere, Harare</p>
+<p class="icons">
+<i class="fab fa-whatsapp"></i><a href="https://wa.me/263712724216">whatsapp</a><br>
+<i class="fab fa-facebook"></i> <a href="https://www.facebook.com/talent.mataba">Facebook </a><br>
+<i class="fab fa-instagram"></i> <a href="https://instagram.com/tale_mataba">Instagram</a><br>
+ <i class="fab fa-tiktok"></i><a href="https://tiktok.com/@.engineer_01"> TikTok </a><br>
+
+</p>
+
+            </div>
+<div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3798.221449296055!2d31.14671501537923!3d-17.81592988783789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDQ4JzU3LjQiUyAzMcKwMDgnNTkuMiJF!5e0!3m2!1sen!2szw!4v1620000000000!5m2!1sen!2szw" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 emTech Services. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
